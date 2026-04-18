@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="min-h-screen bg-cyan-900/70 flex items-center justify-center">
+        
+        <div class="bg-gray-800 rounded-2xl p-6 w-80 shadow-2xl">
+            
+            
+            <h1 class="text-center text-white font-bold tracking-widest text-2xl mb-4">Calculator</h1>
+            
+            
+            <div id="display" class="bg-gray-900 text-white text-right text-3xl font-bold p-4 rounded-xl mb-4 h-16 flex items-center justify-end overflow-hidden">
+                0
+            </div>
+            
+            
+            <div class="grid grid-cols-4 gap-3">
+                
+                
+                <button onclick="pressBtn('AC')" class="bg-red-500 text-white col-span-2 h-14 rounded-xl text-xl font-bold hover:bg-red-400 active:scale-95 transition-all">AC</button>
+                <button onclick="pressBtn('%')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">%</button>
+                <button onclick="pressBtn('/')" class="bg-orange-500 text-white h-14 rounded-xl text-xl font-bold hover:bg-orange-400 active:scale-95 transition-all">/</button>
+
+                
+                <button onclick="pressBtn('7')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">7</button>
+                <button onclick="pressBtn('8')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">8</button>
+                <button onclick="pressBtn('9')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">9</button>
+                <button onclick="pressBtn('*')" class="bg-orange-500 text-white h-14 rounded-xl text-xl font-bold hover:bg-orange-400 active:scale-95 transition-all">*</button>
+
+                
+                <button onclick="pressBtn('4')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">4</button>
+                <button onclick="pressBtn('5')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">5</button>
+                <button onclick="pressBtn('6')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">6</button>
+                <button onclick="pressBtn('-')" class="bg-orange-500 text-white h-14 rounded-xl text-xl font-bold hover:bg-orange-400 active:scale-95 transition-all">-</button>
+
+                
+                <button onclick="pressBtn('1')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">1</button>
+                <button onclick="pressBtn('2')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">2</button>
+                <button onclick="pressBtn('3')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">3</button>
+                <button onclick="pressBtn('+')" class="bg-orange-500 text-white h-14 rounded-xl text-xl font-bold hover:bg-orange-400 active:scale-95 transition-all">+</button>
+
+                
+                <button onclick="pressBtn('0')" class="bg-gray-700 text-white col-span-2 h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">0</button>
+                <button onclick="pressBtn('.')" class="bg-gray-700 text-white h-14 rounded-xl text-xl font-bold hover:bg-gray-600 active:scale-95 transition-all">.</button>
+                <button onclick="pressBtn('=')" class="bg-green-500 text-white h-14 rounded-xl text-xl font-bold hover:bg-green-400 active:scale-95 transition-all">=</button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
